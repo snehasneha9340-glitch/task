@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
+hi
+=======
 hi..modified in feature-1
+>>>>>>> feature-1

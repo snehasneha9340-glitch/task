@@ -1,2 +1,5 @@
 hello
+HEAD
 hi...modified in feature-1s
+hi
+feature-2

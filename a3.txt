@@ -1,2 +1,5 @@
 hii
-hello...modified in feature-1s
+HEAD
+hello...modified in feature-1
+hello
+feature-2
